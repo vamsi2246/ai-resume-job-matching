@@ -1,0 +1,62 @@
+[
+ {
+   "title": "Machine Learning Engineer",
+   "company": "Tech Innovators Inc.",
+   "description": "Develops and deploys ML models to production. Strong Python and TensorFlow experience required. Work remotely setting up MLOps pipelines.",
+   "skills": ["Python", "Machine Learning", "TensorFlow", "MLOps", "Docker"]
+ },
+ {
+   "title": "Data Engineer",
+   "company": "DataCorp",
+   "description": "Builds and maintains robust data pipelines and data warehouses. Experience with Apache Spark, Airflow, and advanced SQL querying.",
+   "skills": ["Python", "Spark", "SQL", "Airflow", "AWS"]
+ },
+ {
+   "title": "Backend Python Developer",
+   "company": "CloudSync",
+   "description": "Builds scalable backend services and REST APIs using FastAPI and Django. Deploys to Kubernetes and manages Postgres databases.",
+   "skills": ["Python", "FastAPI", "Django", "Kubernetes", "PostgreSQL", "REST API"]
+ },
+ {
+   "title": "Data Scientist",
+   "company": "Insight Analytics",
+   "description": "Analyzes complex datasets to drive business decisions. Extensive experience with Python, Pandas, Scikit-learn, and A/B testing methodologies.",
+   "skills": ["Python", "Pandas", "Scikit-Learn", "Data Analysis", "SQL", "Statistics"]
+ },
+ {
+   "title": "NLP Engineer",
+   "company": "LangChain Systems",
+   "description": "Specializes in Natural Language Processing, text classification, and Large Language Model (LLM) fine-tuning. Experience with PyTorch and spaCy.",
+   "skills": ["Python", "NLP", "Machine Learning", "PyTorch", "spaCy", "Transformer Models"]
+ },
+ {
+   "title": "Software Architect",
+   "company": "Enterprise Solutions",
+   "description": "Designs large-scale distributed systems and microservices architectures. Extensive experience in cloud infrastructure, Go, and Python.",
+   "skills": ["Python", "Go", "System Design", "Microservices", "AWS", "Docker"]
+ },
+ {
+   "title": "Frontend React Developer",
+   "company": "Webify Startup",
+   "description": "Develops modern, responsive user interfaces using React, Tailwind CSS, and Framer Motion. Connects to complex GraphQL backends.",
+   "skills": ["JavaScript", "React", "Node.js", "Tailwind CSS", "GraphQL"]
+ },
+ {
+   "title": "Full Stack Developer",
+   "company": "Global Tech",
+   "description": "Develops both frontend and backend applications using React and Python Node.js. Handles complete software lifecycle and CI/CD.",
+   "skills": ["Python", "React", "JavaScript", "SQL", "CI/CD", "Docker"]
+ },
+ {
+   "title": "AI Research Scientist",
+   "company": "DeepMind Alt",
+   "description": "Conducts cutting-edge research in Deep Learning and Computer Vision. Publishes papers and prototypes novel neural network architectures.",
+   "skills": ["Python", "Deep Learning", "Computer Vision", "PyTorch", "TensorFlow", "Mathematics"]
+ },
+ {
+   "title": "DevOps Engineer",
+   "company": "Infrastructure Base",
+   "description": "Manages cloud infrastructure across AWS and GCP, CI/CD pipelines via GitHub Actions, and Kubernetes clusters using Terraform.",
+   "skills": ["Python", "Bash", "Terraform", "Kubernetes", "Docker", "AWS", "CI/CD"]
+ }
+]
